@@ -22,7 +22,7 @@ In order to use the Employee Onboarding application you'll need to have the foll
    * _**Enterprise Messaging**_ service instance with the _**default**_ plan named `messaging`.
    * **_Authorization & Trust Management_** service instance with the _**application**_ plan named `xsuaa-authentication`.
    * Role collection containing _**ManageRole**_ and _**ReadRole**_ for the _**Enterprise Messaging Hub**_, mapped to the user you'll be using to configure the application.
-   * Role collection containing _**Onboarder**_ for the _**Employee Onboarding **_ application, mapped to the user you'll be using to access the application.
+   * Role collection containing _**Onboarder**_ for the _**Employee Onboarding**_ application, mapped to the user you'll be using to access the application.
    * _**SAP Cloud Platform Identity Authentication**_ tenant with configured trust with the _**SAP Cloud Platform**_ subaccount.
 * SAP SuccessFactors tenant
    * Configured trust with the same _**SAP Cloud Platform Identity Authentication**_ tenant with your SAP SuccessFactors users replicated in it.. 
